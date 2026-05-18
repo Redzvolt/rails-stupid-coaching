@@ -1,0 +1,9 @@
+<h1>Stupid Coaching</h1>
+<form action="/answer" method="get">
+  <label for="question">Ask your coach anything:</label>
+  <div class="d-flex">
+    <input type="text" id="question" name="answer" class="rounded-start"
+    value="<%= params[:answer] %>">
+    <input type="submit" value="Ask!" class="bg-primary text-white rounded-end border-primary p-1">
+  </div>
+</form>
